@@ -2,6 +2,7 @@ The messaging for state estimation with Valkyrie can remain largely the same as 
 
 
 ***
+# s
 
 What we have used with Atlas since 2014. Note that state-sync will need to be entirely re-written for Valk as it contains hardware specific features e.g. using the duplicate Atlas arm sensors:
 ![State Estimation Mode 1](images/se_mode_1.png)
