@@ -23,3 +23,12 @@ This mode is really only for running off of logs. It uses the same signals expos
 
 This is the target for Valkyrie. 
 ![State Estimation Mode 4](images/se_mode_4.png)
+
+
+**Update 19 Jan 2016**
+These are the final signal names and types:
+* VAL_CORE_ROBOT_STATE: drc::joint_states_t
+* VAL_IMU_*: drc::ins_t (was mav::ins_t)
+* VAL_FORCE_TORQUE: drc::six_axis_force_torque_array_t
+* VAL_COMMAND_FEEDBACK: drc::joint_angles_t
+* ROBOT_COMMAND: currently drc::atlas_command_t, TBD as controller comes online
