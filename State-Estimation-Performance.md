@@ -5,7 +5,7 @@
 - but motion of the robot (e.g. walking) can cause the bias estimate to change alot - which is
   clearly in the actual bias
 
-#### Force Torque Tare-ing
+#### Force Torque Tares
 1. raw_force_z_leftAnkleRoll - raw value sensed by ATI sensor
 2. leftFootSensorForceCalibrationOffsetZ - the calibration value taken when the tare button is pressed.
 
